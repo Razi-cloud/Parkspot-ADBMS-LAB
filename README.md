@@ -56,7 +56,7 @@ http://localhost:3000
 
 This project demonstrates practical implementation of database management concepts, backend development, data integrity, security, and blood inventory management.
 
-##App features
+App features
 
 Browse and filter parking lots by area, maximum rate and free slots.
 A visual bay bar shows how full each lot is.
@@ -70,4 +70,4 @@ Bonus: AI search
 Type a sentence like "cheap parking in Gulberg with free spaces" and it becomes a MongoDB filter, using Claude if an API key is set, or a built-in parser otherwise.
 The server whitelists the AI's output and builds the query itself, so the AI never writes raw queries.
 
-##Mentor:https://www.linkedin.com/in/muhammad-moiz-rashad-swe/
+Mentor:https://www.linkedin.com/in/muhammad-moiz-rashad-swe/
